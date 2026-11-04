@@ -4,7 +4,6 @@ A modern, high-performance web application built with **React** and **Vite** tha
 
 ![React](https://img.shields.io/badge/React-18.x-61dafb?logo=react)
 ![Vite](https://img.shields.io/badge/Vite-5.x-646cff?logo=vite)
-![License](https://img.shields.io/badge/License-MIT-blue.svg)
 
 ---
 
