@@ -41,7 +41,7 @@ The project separates concerns between UI rendering, layout control, and data fe
 ## 📂 Project Directory Overview
 
 ```text
-nsas-apod-app/
+nasa-apod-app/
 ├── public/          # Static public assets & favicon
 ├── src/
 │   ├── assets/      # Vector icons, fallback graphics, and global styles
