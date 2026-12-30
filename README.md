@@ -5,6 +5,10 @@ A modern, high-performance web application built with **React** and **Vite** tha
 ![React](https://img.shields.io/badge/React-18.x-61dafb?logo=react)
 ![Vite](https://img.shields.io/badge/Vite-5.x-646cff?logo=vite)
 
+## Preview
+
+<img width="1469" height="871" alt="Screenshot 2026-12-30 at 11 50 32 AM" src="https://github.com/user-attachments/assets/827252e2-0af4-4a92-8c88-37a63861e22c" />
+
 ---
 
 ## 🛰️ Core Features
